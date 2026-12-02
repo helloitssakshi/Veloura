@@ -1,0 +1,46 @@
+name: veloura
+description: A mood-based lifestyle app
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '^3.7.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.1.0
+  shared_preferences: ^2.2.2
+  url_launcher: ^6.2.4
+  share_plus: ^9.0.0
+  image_picker: ^1.0.7
+  cached_network_image: ^3.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/relax_1.jpg
+    - assets/images/relax_2.jpg
+    - assets/images/relax_3.jpg
+    - assets/images/romantic_1.jpg
+    - assets/images/romantic_2.jpg
+    - assets/images/romantic_3.jpg
+    - assets/images/productive_1.jpg
+    - assets/images/productive_2.jpg
+    - assets/images/productive_3.jpg
+    - assets/images/social_1.jpg
+    - assets/images/social_2.jpg
+    - assets/images/social_3.jpg
+    - assets/images/adventure_1.jpg
+    - assets/images/adventure_2.jpg
+    - assets/images/adventure_3.jpg
+    - assets/images/no mood_1.jpg
+    - assets/images/no mood_2.jpg
+    - assets/images/adventure_3.jpg
